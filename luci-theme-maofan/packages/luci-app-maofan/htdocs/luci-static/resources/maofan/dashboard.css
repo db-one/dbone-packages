@@ -3858,3 +3858,9 @@ html[data-darkmode="true"] .mf-upg-log {
 		justify-content: flex-end;
 	}
 }
+
+#view {
+    display: block !important;      /* 取消 flex 布局，改为块布局 */
+    flex-direction: unset !important;
+    gap: 0 !important;              /* 去掉区块间距，或改成你需要的值 */
+}
