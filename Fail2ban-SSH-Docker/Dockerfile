@@ -3,7 +3,7 @@
 # renovate: datasource=github-tags depName=fail2ban/fail2ban
 ARG FAIL2BAN_VERSION=1.1.1
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=debian versioning=debian
 ARG DEBIAN_VERSION=trixie-slim
 
@@ -12,10 +12,8 @@ ARG FAIL2BAN_VERSION
 ADD "https://github.com/fail2ban/fail2ban.git#${FAIL2BAN_VERSION}" .
 
 FROM debian:${DEBIAN_VERSION} AS debian
-ARG DEBIAN_FRONTEND=noninteractive
 RUN --mount=from=src,target=/tmp/fail2ban,rw \
-  apt-get update \
-  && apt-get install -y --no-install-recommends \
+  apt-get update && apt-get install -y --no-install-recommends \
     bash \
     ca-certificates \
     curl \
