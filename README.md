@@ -52,6 +52,7 @@ luci-theme-maofan    #主题-maofan
 ###### luci-app-smartinfo    #磁盘监控 ，该工具帮助您通过S.M.A.R.T技术来监控您硬盘的健康状况
 ###### luci-app-autotimeset    #定时设置，替代luci-app-autoreboot
 ###### luci-app-run    #RUN安装器
+###### luci-app-netmode    #一键切换路由/纯AP模式
 #
 
 
