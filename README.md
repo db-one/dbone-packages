@@ -21,10 +21,11 @@
 ###### luci-app-openclash
 #
 ### 主题
-###### luci-theme-material   #主题-material
-luci-theme-maofan    #主题-maofan
-###### luci-theme-rosy    #主题-rosy
-###### luci-theme-neobird    #主题-小清新 Neobird
+###### luci-theme-material   #主题
+###### luci-theme-carbon   #主题
+###### luci-theme-maofan    #主题
+###### luci-theme-rosy    #主题
+###### luci-theme-neobird    #主题-小清新
 ###### luci-theme-design    #主题-design 基于Neobird修改
 ###### luci-app-design-config    #design 主题设置
 #
